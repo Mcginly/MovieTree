@@ -947,7 +947,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bor
 <input type="file" id="jsonInput" accept=".json,application/json" hidden>
 
 
-
+<script src="title-normalizer.js"></script>
 <script>
 'use strict';
 (function(){
@@ -1068,7 +1068,12 @@ function rebuild(){
     var key=en.path;
     if(HIDDEN.indexOf(key)>=0){return;}
     var p=parseName(baseName(en.path));
-    var m={id:'f'+hash(key),key:key,title:en.title||p.title,year:en.year||p.year,genre:en.genre||'другое',
+    var rawTitle=en.title||p.title;
+    // Кривые транслитные/английские названия чиним на русские (title-normalizer.js);
+    // уже кириллические названия не трогаем.
+    var normFn=(typeof normalizeTitle==='function')?normalizeTitle:function(t){return t;};
+    var fixedTitle=/[\u0430-\u044f\u0410-\u042f\u0451\u0401]/.test(String(rawTitle||''))?rawTitle:normFn(String(rawTitle||''));
+    var m={id:'f'+hash(key),key:key,title:fixedTitle,year:en.year||p.year,genre:en.genre||'другое',
       rating:clamp(parseInt(en.rating,10)||0,0,5),watched:!!en.watched,fav:!!en.fav,note:en.note||'',
       dur:Math.max(0,parseInt(en.dur,10)||0),pos:0,size:Math.max(0,parseInt(en.size,10)||0),
       ext:extOf(en.path),ord:i,file:FILES[key]||null,paths:[]};
