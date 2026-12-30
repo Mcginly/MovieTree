@@ -2,7 +2,7 @@
 window.KINOELKA_DISC = {
  "detached": true,
  "title": "Моя коллекция",
- "generated": "2026-12-30T11:07:55.281Z",
+ "generated": "2026-12-30T11:27:13.069Z",
  "files": [
   {
    "path": "Фильмы/Подземелья и драконы Честь среди воров_2023_WEB-DLRip-AVC.mkv",
@@ -92,7 +92,7 @@ window.KINOELKA_DISC = {
    "modified": 1798571282335
   },
   {
-   "path": "Фильмы/Шрэк (2001) {BDRip-AVC}/Шрэк (2001) {BDRip-AVC} [Живов] [Дольский].mkv",
+   "path": "Фильмы/Шрэк (2001) {BDRip-AVC}/Шрэк (2001) {BDRip-AVC} [Живов] [Дольский].mkv",
    "title": "Шрек",
    "genre": "другое",
    "year": 2001,
@@ -551,7 +551,7 @@ window.KINOELKA_DISC = {
    "modified": 1798625040171
   },
   {
-   "path": "Фильмы/Киберпанк. Бегущие по краю. 2022. EniaHD (WEB-DL 720p)/Cyberpunk.Edgerunners.s01e10. Мой лунный мальчик.mkv",
+   "path": "Фильмы/Киберпанк. Бегущие по краю. 2022. EniaHD (WEB-DL 720p)/Cyberpunk.Edgerunners.s01e10. Мой лунный мальчик.mkv",
    "title": "Киберпанк. Бегущие по краю · 10",
    "genre": "другое",
    "year": 2022,
