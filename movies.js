@@ -2,7 +2,7 @@
 window.KINOELKA_DISC = {
  "detached": true,
  "title": "Моя коллекция",
- "generated": "2026-12-30T11:27:13.069Z",
+ "generated": "2026-12-30T12:21:53.646Z",
  "files": [
   {
    "path": "Фильмы/Подземелья и драконы Честь среди воров_2023_WEB-DLRip-AVC.mkv",
@@ -92,7 +92,7 @@ window.KINOELKA_DISC = {
    "modified": 1798571282335
   },
   {
-   "path": "Фильмы/Шрэк (2001) {BDRip-AVC}/Шрэк (2001) {BDRip-AVC} [Живов] [Дольский].mkv",
+   "path": "Фильмы/Шрэк (2001) {BDRip-AVC}/Шрэк (2001) {BDRip-AVC} [Живов] [Дольский].mkv",
    "title": "Шрек",
    "genre": "другое",
    "year": 2001,
@@ -446,6 +446,20 @@ window.KINOELKA_DISC = {
    "modified": 1798625064982
   },
   {
+   "path": "Фильмы/Black Lagoon [TV1]/BLACK LAGOON EP09.mkv",
+   "title": "Блакк лагон еп09",
+   "genre": "другое",
+   "size": 629082671,
+   "modified": 1798581094004
+  },
+  {
+   "path": "Фильмы/Black Lagoon [TV1]/BLACK LAGOON EP08.mkv",
+   "title": "Блакк лагон еп08",
+   "genre": "другое",
+   "size": 487608293,
+   "modified": 1798581063437
+  },
+  {
    "path": "Фильмы/Киберпанк. Бегущие по краю. 2022. EniaHD (WEB-DL 720p)/Cyberpunk.Edgerunners.s01e08. Останься.mkv",
    "title": "Киберпанк. Бегущие по краю · 08",
    "genre": "другое",
@@ -459,6 +473,20 @@ window.KINOELKA_DISC = {
    "genre": "другое",
    "size": 414431019,
    "modified": 1798625081233
+  },
+  {
+   "path": "Фильмы/Black Lagoon [TV1]/BLACK LAGOON EP03.mkv",
+   "title": "Блакк лагон еп03",
+   "genre": "другое",
+   "size": 579822203,
+   "modified": 1798580968761
+  },
+  {
+   "path": "Фильмы/Black Lagoon [TV1]/BLACK LAGOON EP02.mkv",
+   "title": "Блакк лагон еп02",
+   "genre": "другое",
+   "size": 557939763,
+   "modified": 1798581011976
   },
   {
    "path": "Фильмы/Киберпанк. Бегущие по краю. 2022. EniaHD (WEB-DL 720p)/Cyberpunk.Edgerunners.s01e05. В центре внимания.mkv",
@@ -476,6 +504,20 @@ window.KINOELKA_DISC = {
    "modified": 1798625035066
   },
   {
+   "path": "Фильмы/Black Lagoon [TV1]/BLACK LAGOON EP01.mkv",
+   "title": "Блакк лагон еп01",
+   "genre": "другое",
+   "size": 511152375,
+   "modified": 1798580908161
+  },
+  {
+   "path": "Фильмы/Black Lagoon [TV1]/BLACK LAGOON EP11.mkv",
+   "title": "Блакк лагон еп11",
+   "genre": "другое",
+   "size": 534402067,
+   "modified": 1798580965085
+  },
+  {
    "path": "Фильмы/Киберпанк. Бегущие по краю. 2022. EniaHD (WEB-DL 720p)/Cyberpunk.Edgerunners.s01e01. Подвел тебя.mkv",
    "title": "Киберпанк. Бегущие по краю · 01",
    "genre": "другое",
@@ -489,6 +531,20 @@ window.KINOELKA_DISC = {
    "genre": "другое",
    "size": 404795993,
    "modified": 1798625076473
+  },
+  {
+   "path": "Фильмы/Black Lagoon [TV1]/BLACK LAGOON EP05.mkv",
+   "title": "Блакк лагон еп05",
+   "genre": "другое",
+   "size": 866184652,
+   "modified": 1798581032235
+  },
+  {
+   "path": "Фильмы/Black Lagoon [TV1]/BLACK LAGOON EP04.mkv",
+   "title": "Блакк лагон еп04",
+   "genre": "другое",
+   "size": 630379246,
+   "modified": 1798580949020
   },
   {
    "path": "Фильмы/Киберпанк. Бегущие по краю. 2022. EniaHD (WEB-DL 720p)/Cyberpunk.Edgerunners.s01e09. Человечество.mkv",
@@ -506,6 +562,20 @@ window.KINOELKA_DISC = {
    "modified": 1798625060446
   },
   {
+   "path": "Фильмы/Black Lagoon [TV1]/BLACK LAGOON EP10.mkv",
+   "title": "Блакк лагон еп10",
+   "genre": "другое",
+   "size": 714897770,
+   "modified": 1798581045736
+  },
+  {
+   "path": "Фильмы/Black Lagoon [TV1]/BLACK LAGOON EP06.mkv",
+   "title": "Блакк лагон еп06",
+   "genre": "другое",
+   "size": 546763929,
+   "modified": 1798581026883
+  },
+  {
    "path": "Фильмы/Киберпанк. Бегущие по краю. 2022. EniaHD (WEB-DL 720p)/Cyberpunk.Edgerunners.s01e07. Сильнее.mkv",
    "title": "Киберпанк. Бегущие по краю · 07",
    "genre": "другое",
@@ -519,6 +589,20 @@ window.KINOELKA_DISC = {
    "genre": "другое",
    "size": 350948766,
    "modified": 1798625018994
+  },
+  {
+   "path": "Фильмы/Black Lagoon [TV1]/BLACK LAGOON EP12.mkv",
+   "title": "Блакк лагон еп12",
+   "genre": "другое",
+   "size": 621003764,
+   "modified": 1798580933858
+  },
+  {
+   "path": "Фильмы/Black Lagoon [TV1]/BLACK LAGOON EP07.mkv",
+   "title": "Блакк лагон еп07",
+   "genre": "другое",
+   "size": 1048057788,
+   "modified": 1798581080204
   },
   {
    "path": "Фильмы/Киберпанк. Бегущие по краю. 2022. EniaHD (WEB-DL 720p)/Cyberpunk.Edgerunners.s01e03. Ловкач.mkv",
@@ -536,6 +620,20 @@ window.KINOELKA_DISC = {
    "modified": 1798624977049
   },
   {
+   "path": "Фильмы/Black Lagoon [TV1]/omake/BLACK LAGOON Omake 4.mkv",
+   "title": "Блакк лагон омаке 4",
+   "genre": "другое",
+   "size": 52397007,
+   "modified": 1798581071670
+  },
+  {
+   "path": "Фильмы/Black Lagoon [TV1]/omake/BLACK LAGOON Omake 3.mkv",
+   "title": "Блакк лагон омаке 3",
+   "genre": "другое",
+   "size": 83485889,
+   "modified": 1798580682795
+  },
+  {
    "path": "Фильмы/Киберпанк. Бегущие по краю. 2022. EniaHD (WEB-DL 720p)/Cyberpunk.Edgerunners.s01e06. Яркое пламя.mkv",
    "title": "Киберпанк. Бегущие по краю · 06",
    "genre": "другое",
@@ -551,7 +649,21 @@ window.KINOELKA_DISC = {
    "modified": 1798625040171
   },
   {
-   "path": "Фильмы/Киберпанк. Бегущие по краю. 2022. EniaHD (WEB-DL 720p)/Cyberpunk.Edgerunners.s01e10. Мой лунный мальчик.mkv",
+   "path": "Фильмы/Black Lagoon [TV1]/omake/BLACK LAGOON Omake 2.mkv",
+   "title": "Блакк лагон омаке 2",
+   "genre": "другое",
+   "size": 53268462,
+   "modified": 1798580889002
+  },
+  {
+   "path": "Фильмы/Black Lagoon [TV1]/omake/BLACK LAGOON Omake 1.mkv",
+   "title": "Блакк лагон омаке 1",
+   "genre": "другое",
+   "size": 36717235,
+   "modified": 1798580061461
+  },
+  {
+   "path": "Фильмы/Киберпанк. Бегущие по краю. 2022. EniaHD (WEB-DL 720p)/Cyberpunk.Edgerunners.s01e10. Мой лунный мальчик.mkv",
    "title": "Киберпанк. Бегущие по краю · 10",
    "genre": "другое",
    "year": 2022,
@@ -639,6 +751,22 @@ window.KINOELKA_DISC = {
   "Фильмы/[CrazyNike94] Suzumiya Haruhi no Shoshitsu [BDRip] [720p]/[CrazyNike94] Suzumiya Haruhi no Shoshitsu.srt",
   "Фильмы/Office.Christmas.Party.2016.BDRip/Office.Christmas.Party.2016.BDRip.srt",
   "Фильмы/Джентльмены_2019_HDRip/Джентльмены_2019_HDRip.srt",
+  "Фильмы/Black Lagoon [TV1]/srt/BLACK LAGOON EP11.srt",
+  "Фильмы/Black Lagoon [TV1]/srt/BLACK LAGOON EP05.srt",
+  "Фильмы/Black Lagoon [TV1]/srt/BLACK LAGOON EP04.srt",
+  "Фильмы/Black Lagoon [TV1]/srt/BLACK LAGOON EP10.srt",
+  "Фильмы/Black Lagoon [TV1]/srt/BLACK LAGOON EP06.srt",
+  "Фильмы/Black Lagoon [TV1]/srt/BLACK LAGOON EP12.srt",
+  "Фильмы/Black Lagoon [TV1]/srt/BLACK LAGOON EP07.srt",
+  "Фильмы/Black Lagoon [TV1]/srt/BLACK LAGOON EP03.srt",
+  "Фильмы/Black Lagoon [TV1]/srt/BLACK LAGOON EP02.srt",
+  "Фильмы/Black Lagoon [TV1]/srt/BLACK LAGOON EP01.srt",
+  "Фильмы/Black Lagoon [TV1]/srt/BLACK LAGOON EP09.srt",
+  "Фильмы/Black Lagoon [TV1]/srt/BLACK LAGOON EP08.srt",
+  "Фильмы/Black Lagoon [TV1]/omake/sub/srt/BLACK LAGOON Omake 3.srt",
+  "Фильмы/Black Lagoon [TV1]/omake/sub/srt/BLACK LAGOON Omake 2.srt",
+  "Фильмы/Black Lagoon [TV1]/omake/sub/srt/BLACK LAGOON Omake 1.srt",
+  "Фильмы/Black Lagoon [TV1]/omake/sub/srt/BLACK LAGOON Omake 4.srt",
   "Фильмы/Cowboy Bebop The Movie Knockin on Heaven's Door/srt/Cowboy Bebop The Movie Knockin on Heaven's Door.srt"
  ]
 };
